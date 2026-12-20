@@ -609,8 +609,6 @@ export function registerVsLedgerScene(g: SceneCtx): void {
       ctx.lineTo(W * 0.085 + bw + 48, ay - 50);
       ctx.closePath();
       ctx.fill();
-      // the rule chip
-      qChip(ctx, 'DISAGREE? THE REGISTER WINS.', W * 0.26, 592, { tone: 'gold', align: 'center', maxW: 700, land: { t0: 1700, t } });
       ctx.restore();
     }
   }

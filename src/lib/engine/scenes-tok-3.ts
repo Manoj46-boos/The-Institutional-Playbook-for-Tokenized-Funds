@@ -94,7 +94,7 @@ export function custodianMapScene(g: SceneCtx): void {
     }
   }
   if (s.source) sourceTag(ctx, W, s.source, 1010);
-  sideHost(g, W * 0.925, {
+  sideHost(g, W * 0.90, {
     gesture: 'present', seed: 73, rig: 1.40, faceDir: 'left', walk: true, groundY: H * 0.72,
   });
   registerHeroObject(g.s.sceneKey, 'custody-dossier', colW * 2 + 100, ch, W, H);
@@ -312,7 +312,7 @@ export function regimesTimelineScene(g: SceneCtx): void {
     ctx.textAlign = 'center';
     ctx.fillText(R.sub, fx, ty + dirY * (stemH + 8) + (R.above ? -46 : 44));
     ctx.restore();
-    registerRect(`regime:${i}`, Math.min(Math.max(110, fx - 150), 1480), ty - (R.above ? stemH + 96 : 0), 280, stemH + 100);
+    registerRect(`regime:${i}`, Math.min(Math.max(165, fx - 150), 1440), ty - (R.above ? stemH + 96 : 0), 280, stemH + 100);
   });
   if (s.source) sourceTag(ctx, W, s.source, 1010);
   registerHeroObject(g.s.sceneKey, 'regimes-spine', x1 - x0, 220, W, H);
